@@ -1,0 +1,14 @@
+name: JPC
+version: 1.0.0
+main: dev.jpc.JpcPlugin
+api-version: '26.3'
+description: Cuerpo falso (jugador conectado) y modo fantasma invisible solo para OPs
+commands:
+  jpc:
+    description: Comandos de JPC (transform / rewind)
+    usage: /jpc <transform|rewind>
+    permission: jpc.use
+permissions:
+  jpc.use:
+    description: Permite usar /jpc
+    default: op
